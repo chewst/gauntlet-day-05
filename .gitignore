@@ -1,0 +1,8 @@
+# Object files
+*.o
+*.obj
+
+ex00/spawn
+ex01/save
+ex01/save.dat
+ex02/visit
