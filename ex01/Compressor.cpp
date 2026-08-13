@@ -10,18 +10,18 @@ std::string Compressor::compress(const std::string& text) {
     bool inNumber = false;  // checker for reading number
 
     // example text : level=3;hp=27
-    for (char c : text) {
-        if (c == '=' ) {
+    for (char character : text) {
+        if (character == '=' ) {
             inNumber = true;   // the text after = is number
             continue; 
         }
-        if (c == ';') {   // the text after ; is hp
-            packed += c; 
+        if (character == ';') {   // the text after ; is hp
+            packed += character; 
             inNumber = false; 
             continue; 
         }
         if (inNumber) {
-            packed += c;
+            packed += character;
         }
     }
 
